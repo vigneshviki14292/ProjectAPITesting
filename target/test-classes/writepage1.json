@@ -1,0 +1,40 @@
+{
+	"data": [
+		{
+			"Country": "India",
+			"Destinations": "8716",
+			"URL": "https:\\/\\/en.wikipedia.org\\/wiki\\/Air_Canada",
+			"flightName": "AirCanada",
+			"id": 548
+		},
+		{
+			"Country": "India",
+			"Destinations": "8712",
+			"URL": "https:\\/\\/en.wikipedia.org\\/wiki\\/Air_Canada",
+			"flightName": "AirCanada",
+			"id": 143
+		},
+		{
+			"Country": "India",
+			"Destinations": "8711",
+			"URL": "https:\\/\\/en.wikipedia.org\\/wiki\\/Air_India",
+			"flightName": "AirIndia",
+			"id": 548
+		},
+		{
+			"Country": "India",
+			"Destinations": "8710",
+			"URL": "https:\\/\\/en.wikipedia.org\\/wiki\\/Air_India",
+			"flightName": "AirIndia",
+			"id": 54
+		}
+	],
+	"page": 1,
+	"per_page": 54,
+	"support": {
+		"text": "For Joining Automation Course, Please Contact-Velmurugan 9944152058",
+		"url": "https:\\/\\/omrbranch.com"
+	},
+	"total": 55,
+	"total_pages": 15
+}

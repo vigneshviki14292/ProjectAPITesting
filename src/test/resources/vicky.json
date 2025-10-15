@@ -1,0 +1,10 @@
+{
+	
+"id": 12345,
+"name": "Jane Doe",
+"email": "jane.doe@example.com",
+"street": "123 Main St",
+"city": "Springfield",
+"state": "IL",
+"zipcode": "62704"
+}
